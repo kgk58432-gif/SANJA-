@@ -1,0 +1,6 @@
+{
+  "name": "SANJA ACADEMY",
+  "description": "SANJA ACADEMY — Learn Today, Lead Tomorrow. Complete Online and Physical Education Management System.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
